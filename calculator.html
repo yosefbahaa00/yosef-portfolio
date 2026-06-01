@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الآلة الحاسبة المتطورة 🧮</title>
+    
+    <!-- تهيئة جوجل وسيو لليوم الثامن -->
+    <meta name="description" content="تطبيق آلة حاسبة ذكية ومتطورة بتصميم مبهج وحديث - يوسف بهاء">
+
+    <style>
+        /* 🌤️ خلفية لبني سماوي مبهجة ونظيفة جداً مريحة للعين */
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+            color: #1e293b;
+            font-family: system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* إطار الحاسبة الأبيض الفخم بحواف دائرية ناعمة وظلال خفيفة */
+        .calc-container {
+            background-color: #ffffff;
+            border: 1px solid #93c5fd;
+            padding: 30px;
+            border-radius: 28px;
+            box-shadow: 0 20px 40px -10px rgba(14, 165, 233, 0.12);
+            width: 100%;
+            max-width: 360px;
+            box-sizing: border-box;
+        }
+
+        /* شاشة عرض الأرقام الرقمية الفاخرة */
+        #calc-display {
+            width: 100%;
+            height: 70px;
+            background-color: #f0f9ff;
+            border: 2px solid #e0f2fe;
+            border-radius: 16px;
+            color: #0369a1;
+            font-size: 32px;
+            font-weight: 800;
+            text-align: left;
+            padding: 10px 15px;
+            box-sizing: border-box;
+            outline: none;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        /* تقسيم الأزرار على شكل شبكة متناسقة (Grid) */
+        .buttons-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        /* التنسيق العام لجميع أزرار الحاسبة */
+        button {
+            height: 60px;
+            border-radius: 14px;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            transition: all 0.15s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        button:active { transform: scale(0.95); }
+
+        /* أزرار الأرقام العادية */
+        .num-btn {
+            background-color: #f8fafc;
+            color: #334155;
+            border: 1px solid #e2e8f0;
+        }
+        .num-btn:hover { background-color: #f1f5f9; }
+
+        /* أزرار العمليات الحسابية (+, -, *, /) */
+        .op-btn {
+            background-color: #e0f2fe;
+            color: #0284c7;
+        }
+        .op-btn:hover { background-color: #bae6fd; }
+
+        /* زر المسح والتصفير (C) */
+        .clear-btn {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+        .clear-btn:hover { background-color: #fca5a5; }
+
+        /* زر اليساوي الأزرق الكبير المميز */
+        .equal-btn {
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+            color: white;
+            grid-column: span 2;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2);
+        }
+        .equal-btn:hover { box-shadow: 0 6px 16px rgba(2, 132, 199, 0.35); }
+    </style>
+</head>
+<body>
+
+    <div class="calc-container">
+        <!-- شاشة العرض والمدخلات -->
+        <input type="text" id="calc-display" readonly placeholder="0">
+        
+        <div class="buttons-grid">
+            <!-- الصف الأول: التصفير والعمليات -->
+            <button class="clear-btn" value="C">C</button>
+            <button class="op-btn" value="/">÷</button>
+            <button class="op-btn" value="*">×</button>
+            <button class="op-btn" value="-">-</button>
+
+            <!-- الصف الثاني -->
+            <button class="num-btn" value="7">7</button>
+            <button class="num-btn" value="8">8</button>
+            <button class="num-btn" value="9">9</button>
+            <button class="op-btn" value="+">+</button>
+
+            <!-- الصف الثالث -->
+            <button class="num-btn" value="4">4</button>
+            <button class="num-btn" value="5">5</button>
+            <button class="num-btn" value="6">6</button>
+            <button class="num-btn" value=".">.</button>
+
+            <!-- الصف الرابع -->
+            <button class="num-btn" value="1">1</button>
+            <button class="num-btn" value="2">2</button>
+            <button class="num-btn" value="3">3</button>
+            <button class="num-btn" value="0">0</button>
+
+            <!-- زر التفعيل النهائي -->
+            <button class="equal-btn" value="=">=</button>
+        </div>
+    </div>
+
+    <!-- السطر السحري لربط ملف الجافا سكريبت الخارجي بدقة -->
+    <script src="calculator.js"></script>
+</body>
+</html>

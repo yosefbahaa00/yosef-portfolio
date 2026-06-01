@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الساعة الرقمية والمؤقت الذكي ⏱️</title>
+    
+    <!-- سيو وجوجل لليوم السادس -->
+    <meta name="description" content="تطبيق ساعة رقمية ومؤقت إنجاز المهام الذكي - يوسف بهاء">
+
+    <style>
+        /* 🌿 خلفية نعناعية هادئة ومبهجة جداً وثابتة */
+        body {
+            background: linear-gradient(135deg, #ad682c 0%, #ff0000 100%);
+            color: #1e293b;
+            font-family: system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* كارت الساعة الأبيض المنظم بحواف ناعمة وظلال خفيفة */
+        .clock-container {
+            background-color: #ffffff;
+            border: 1px solid #ff0000;
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 15px 30px -5px rgba(22, 163, 74, 0.08);
+            width: 100%;
+            max-width: 400px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        h1 { color: #a31616; margin-top: 0; font-size: 22px; font-weight: 800; margin-bottom: 25px; }
+
+        /* شاشة عرض أرقام الساعة الحية */
+        .digital-clock {
+            font-size: 44px;
+            font-weight: 800;
+            color: #111827;
+            background-color: #ff0000;
+            padding: 15px;
+            border-radius: 16px;
+            border: 1px dashed #d10000;
+            letter-spacing: 1px;
+            margin-bottom: 30px;
+        }
+
+        .timer-title { font-size: 15px; font-weight: 700; color: #475569; margin-bottom: 10px; }
+
+        /* شاشة عرض عداد الدقائق التنازلي */
+        .timer-display {
+            font-size: 54px;
+            font-weight: 800;
+            color: #ff0000;
+            margin: 10px 0 20px 0;
+        }
+
+        /* صف أزرار التحكم */
+        .button-group { display: flex; gap: 10px; justify-content: center; }
+
+        button {
+            flex: 1;
+            padding: 14px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .start-btn {
+            background: linear-gradient(135deg, #ff0000 0%, #ff0000 100%);
+            color: rgb(255, 255, 255);
+            box-shadow: 0 4px 12px rgba(22, 163, 74, 0.2);
+        }
+        .start-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 15px rgba(163, 22, 22, 0.3); }
+
+        .stop-btn {
+            background-color: #ff0000;
+            color: #ffffff;
+            border: 1px solid #cbd5e1;
+        }
+        .stop-btn:hover { background-color: #ff0000; }
+    </style>
+</head>
+<body>
+
+    <div class="clock-container">
+        <h1>الساعة والمؤقت الذكي ⏱️</h1>
+        
+        <!-- شاشة عرض الساعة الحية -->
+        <div class="digital-clock" id="live-clock">00:00:00 م</div>
+
+        <div class="timer-title">⏱️ مؤقت التركيز (بومودورو):</div>
+        <!-- شاشة عرض عداد التوقيت التنازلي -->
+        <div class="timer-display" id="timer-display">25:00</div>
+
+        <div class="button-group">
+            <button class="start-btn" id="start-btn">ابدأ التركيز</button>
+            <button class="stop-btn" id="stop-btn">إيقاف</button>
+        </div>
+    </div>
+
+    <!-- ربط ملف الجافا سكريبت المسؤول عن تحريك الوقت -->
+    <script src="clock.js"></script>
+</body>
+</html>

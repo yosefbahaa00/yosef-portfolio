@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة الميزانية 💰</title>
+    <style>
+        body { background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 100%); color: #334155; font-family: system-ui, -apple-system, sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; margin: 0; padding: 20px; box-sizing: border-box; }
+        .budget-container { background-color: #ffffff; border: 1px solid #e2e8f0; padding: 35px 30px; border-radius: 24px; box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08); width: 100%; max-width: 400px; box-sizing: border-box; }
+        h1 { text-align: center; color: #0f172a; margin-top: 0; font-size: 24px; font-weight: 800; margin-bottom: 25px; }
+        .input-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+        label { font-size: 14px; font-weight: 700; color: #475569; }
+        #income-input { background-color: #f8fafc; border: 2px solid #cbd5e1; color: #15803d; padding: 14px; border-radius: 12px; font-size: 16px; font-weight: bold; outline: none; }
+        #expense-input { background-color: #f8fafc; border: 2px solid #cbd5e1; color: #b91c1c; padding: 14px; border-radius: 12px; font-size: 16px; font-weight: bold; outline: none; }
+        button { background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); color: white; border: none; padding: 16px; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; width: 100%; margin-top: 5px; }
+        .result-box { margin-top: 25px; padding: 20px; background-color: #f8fafc; border-radius: 16px; text-align: center; }
+        .balance { font-weight: 800; font-size: 32px; color: #0f766e; margin-top: 6px; }
+    </style>
+</head>
+<body>
+    <div class="budget-container">
+        <h1>حاسبة الميزانية 💰</h1>
+        <div class="input-group">
+            <label>إجمالي الدخل الشهري:</label>
+            <input type="number" id="income-input" placeholder="مثال: 5000">
+        </div>
+        <div class="input-group">
+            <label>إجمالي المصاريف الشهري:</label>
+            <input type="number" id="expense-input" placeholder="مثال: 2000">
+        </div>
+        <button id="calc-btn">احسب المتبقي الآن</button>
+        <div class="result-box">
+            <div style="color: #64748b; font-weight: 500;">المبلغ المتبقي في محفظتك:</div>
+            <div class="balance" id="balance-result">0 ج.م</div>
+        </div>
+    </div>
+    <script src="budget.js"></script>
+</body>
+</html>

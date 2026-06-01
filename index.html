@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمال يوسف</title>
+    <meta name="description" content="معرض أعمال يوسف بهاء - مبرمج فرونت إند محترف ومطور مواقع">
+    <meta name="keywords" content="يوسف بهاء, Yosef Bahaa, portfolio, مبرمج, فرونت إند">
+    <meta name="author" content="Yosef Bahaa">
+    <style>
+        body {
+            background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e1b4b 100%);
+            color: #f1f5f9;
+            font-family: system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .card {
+            background-color: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(71, 85, 105, 0.4);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.05);
+        }
+        .text-center { text-align: center; }
+        .badge {
+            display: inline-block;
+            background-color: rgba(99, 102, 241, 0.1);
+            color: #818cf8;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+        p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0 0 24px 0;
+        }
+        button {
+            background-color: #4f46e5;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+        }
+        button:hover { background-color: #4338ca; }
+        .skills-grid {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+        .skill-tag {
+            background-color: rgba(51, 65, 85, 0.8);
+            border: 1px solid rgba(71, 85, 105, 0.5);
+            color: #e2e8f0;
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .project-box {
+            background-color: rgba(15, 23, 42, 0.4);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+            padding: 16px;
+            border-radius: 12px;
+            margin-top: 12px;
+        }
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .project-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #e2e8f0;
+            margin: 0;
+        }
+        .project-desc {
+            color: #94a3b8;
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card text-center" dir="ltr">
+            <span class="badge">Frontend Developer Portfolio</span>
+            <h1 style="font-size: 32px; font-weight: 800; margin: 0 0 12px 0; color: #ffffff;">
+                Hi, I'm <span style="color: #22d3ee;">Yosef Bahaa</span>
+            </h1>
+            <p>I am a front-end developer, and I've started my practical journey to apply everything I've learned and build real-world applications.</p>
+            <button id="alert-btn"> My Message</button>
+        </div>
+
+        <div class="card text-center">
+            <h2 style="color: #818cf8; font-size: 20px; font-weight: 700; margin: 0 0 8px 0;">Coding Skills</h2>
+            <p style="margin-bottom: 0; color: #94a3b8; font-size: 14px;">التقنيات التي تدربت عليها وأتقنها:</p>
+            <div class="skills-grid" dir="ltr">
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+            </div>
+        </div>
+
+        <div class="card">
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">1. Budget Tracker App</h3>
+                    <a href="budget.html" style="font-size: 12px; color: #22d3ee; font-weight: bold; text-decoration: underline;">Open App 🚀</a>
+                </div>
+                <p class="project-desc" style="text-align: left;">تطبيق تفاعلي لحساب الميزانية والمصاريف الشهرية.</p>
+            </div>
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">2. Weather Dashboard</h3>
+                    <a href="weather.html" style="font-size: 12px; color: #22d3ee; font-weight: bold; text-decoration: underline;">Open App 🌤️</a>
+                </div>
+                <p class="project-desc" style="text-align: left;">تطبيق يسحب بيانات الطقس الحية عبر الـ API.</p>
+            </div>
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">3. Pomodoro Clock App</h3>
+                    <a href="clock.html" style="font-size: 12px; color: #22d3ee; font-weight: bold; text-decoration: underline;">Open App ⏱️</a>
+                </div>
+                <p class="project-desc" style="text-align: left;">ساعة رقمية مع مؤقت تنازلي ذكي لإدارة الوقت.</p>
+            </div>
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">4. Todo List App</h3>
+                    <a href="todo.html" style="font-size: 12px; color: #22d3ee; font-weight: bold; text-decoration: underline;">Open App 📝</a>
+                </div>
+                <p class="project-desc" style="text-align: left;">تطبيق إدارة المهام اليومية مع الحفظ التلقائي.</p>
+            </div>
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">5. Advanced Calculator</h3>
+                    <a href="calculator.html" style="font-size: 12px; color: #22d3ee; font-weight: bold; text-decoration: underline;">Open App 🧮</a>
+                </div>
+                <p class="project-desc" style="text-align: left;">آلة حاسبة ذكية لمعالجة العمليات الرياضية المعقدة.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>
